@@ -63,6 +63,15 @@ git commit -m "chore: enable Git LFS for .blend and .glb binaries"
 - Modify: `build_60_blackthorn_exterior.py:55` (OUTPUT_PATH)
 - Create: `models/60_blackthorn.blend` (LFS-tracked output)
 
+> **⚠️ Superseded — done differently.** This task was completed by **moving the
+> existing hand-fixed `.blend`** into `models/` (commit `f6bdabc`), not by
+> re-running the script. Fixes were applied directly in the `.blend` via the
+> Blender MCP and never written back to the script, so the two have diverged.
+> **Do not run the script to regenerate the `.blend`** — it would lose those
+> fixes. The `.blend` is now the source of truth. See [`../../blender-mcp.md`](../../blender-mcp.md)
+> and the project README. The `OUTPUT_PATH` edit (Step 2) was still applied so
+> the path is correct if the script is ever brought back in sync.
+
 - [ ] **Step 1: Create the models directory**
 
 ```bash

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "/Users/tobinelavathil/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/tobinelavathil/blender_mcp/mcp",
+        "run",
+        "blender-mcp"
+      ],
+      "env": {
+        "BLENDER_PATH": "/Applications/Blender.app/Contents/MacOS/Blender"
+      }
+    }
+  }
+}
