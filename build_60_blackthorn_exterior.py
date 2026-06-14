@@ -52,7 +52,7 @@ from mathutils import Vector
 # CONFIGURATION
 # ============================================================================
 
-OUTPUT_PATH = os.path.expanduser("~/Documents/60_Blackthorn.blend")
+OUTPUT_PATH = os.path.expanduser("~/dev/house-reno/models/60_blackthorn.blend")
 CLEAR_EXISTING = True   # wipe current scene before building
 
 # --- House body (from CAD) -------------------------------------------------
